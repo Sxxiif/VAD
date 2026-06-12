@@ -1,0 +1,7 @@
+librosa
+scikit-learn
+joblib
+numpy
+matplotlib
+customtkinter
+Pillow

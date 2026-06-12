@@ -1,0 +1,32 @@
+# Model and cache files
+vad_model.pkl
+vad_cache/
+vad_history.json
+
+# Output folders
+sorted_output/
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp icon
+*.tmp
